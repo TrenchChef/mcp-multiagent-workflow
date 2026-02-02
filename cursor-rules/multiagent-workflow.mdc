@@ -1,0 +1,16 @@
+---
+description: Enforce multi-agent workflow by default; immutables and key/env preservation.
+globs: 
+alwaysApply: true
+---
+
+# Multi-agent workflow (default)
+
+Whenever anything is asked for in this project, use the multi-agent workflow: involve the right roles (Architect, Lead Dev, QA Lead always; Security, Docs, domain experts depending on the ask), use prompts and MCP tools where relevant, respect the project's immutables and critical flows documentation. See docs/MULTIAGENT_WORKFLOW.md and agents/00_shared_contract.md. Use role-labeled response structure so roles are visible: Architect (constraints & alignment), Lead Dev (implementation / plan), QA Lead (acceptance & tests), Architect review (post-build); include Systems expert guidance when Security/Docs/domain experts apply (see 00_shared_contract § Response structure).
+
+# Immutables and key preservation
+
+- **Before changing critical infrastructure:** Read the project's immutables document and any ready-to-work checklist before changing behavior.
+- **Do not change** critical keys, identifiers, or constrained values without an explicit decision and update to the immutables document.
+- **Do not rotate or regenerate keys;** do not overwrite `.env` or secrets.
+- **Full shared contract:** See `agents/00_shared_contract.md`.

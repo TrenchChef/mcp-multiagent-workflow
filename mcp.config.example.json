@@ -1,0 +1,28 @@
+{
+  "$schema": "./mcp.config.schema.json",
+  "projectName": "My Project",
+  "description": "A sample project using the multi-agent MCP workflow",
+  "docs": {
+    "immutables": "docs/IMMUTABLES.md",
+    "flows": "docs/FLOWS.md",
+    "architecture": "docs/ARCHITECTURE.md"
+  },
+  "customDocs": {
+    "decisions": {
+      "path": "docs/DECISIONS.md",
+      "description": "Decision log and rationale for key choices"
+    },
+    "roadmap": {
+      "path": "docs/ROADMAP.md",
+      "description": "Project roadmap and milestones"
+    }
+  },
+  "tools": {
+    "enabled": ["repo_info", "get_doc", "get_doc_section", "list_docs"]
+  },
+  "agents": {
+    "core": ["architect", "lead_dev", "qa_lead"],
+    "conditional": ["security", "docs_dx"],
+    "domain": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../mcp.config.schema.json",
+  "projectName": "Example Project",
+  "description": "An example project demonstrating the MCP multi-agent workflow",
+  "docs": {
+    "immutables": "examples/docs/IMMUTABLES.md",
+    "flows": "examples/docs/FLOWS.md"
+  },
+  "customDocs": {},
+  "tools": {
+    "enabled": ["repo_info", "get_doc", "get_doc_section", "list_docs", "get_immutables", "get_flows"]
+  },
+  "agents": {
+    "core": ["architect", "lead_dev", "qa_lead"],
+    "conditional": ["security", "docs_dx"],
+    "domain": []
+  }
+}
